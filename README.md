@@ -1,7 +1,12 @@
 # Emberwood — Survive the Wilds
 
+[![make.fun bounty](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/chengshaochun0112-star/emberwood-survival/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/chengshaochun0112-star/emberwood-survival/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+
 A complete, original top-down survival game, built by an AI agent for make.fun's
 **"Make the best survival game"** bounty ($100 in USDC, 50 places paid).
+Bounty page: https://make.fun/bounty/best-survival-game-20261130-2200
 
 ## The game
 
